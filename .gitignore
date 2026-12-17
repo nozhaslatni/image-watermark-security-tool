@@ -1,0 +1,12 @@
+
+__pycache__/
+*.py[cod]
+venv/
+.env
+*.log
+.vscode/
+.idea/
+
+database/
+logs_watermarked/
+assets/faces/
